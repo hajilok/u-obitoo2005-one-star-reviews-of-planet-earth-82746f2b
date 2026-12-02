@@ -2,18 +2,18 @@
 [![rank](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/hajilok/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/rank.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/leaderboard?ref=41fw6r6c)
 [![reward](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/hajilok/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/reward.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b?ref=41fw6r6c)
 
-# One-Star Reviews of Planet Earth — a thirsty complaint
+# One-Star Reviews of Planet Earth — a guest who cannot leave
 
 This entry is a single plain-text line: a one-star review of the planet.
-The joke is built from a plain statistic that everyone half-remembers.
-Most of the surface is water, yet almost none of it can be drunk.
-That gap between abundance and usefulness is the first turn of the line.
-The second turn moves to the land, which sounds like the safer option.
-It is not, because the dry part arrives with wasps already installed.
-Calling them pre-loaded borrows the language of unwanted bundled software.
-The review therefore complains about both halves of the planet at once.
+It borrows the voice of a lodging review, in four short complaints.
+Check-in is birth, which nobody chose or could refuse.
+The host never showed, so there is nobody to complain to.
+The pool is the ocean: salty, with sharks included as an amenity.
+The final turn is that checkout is death, so the stay cannot be ended early.
+Each fragment is a concrete grievance a reader recognises at once.
+The staccato rhythm lets every complaint land before the next arrives.
 Nothing in the line needs a setup beyond the star rating at its start.
-The wording stays deliberately short, so the final word lands cleanly as the punchline.
+The wording stays deliberately short, so the final word is the punchline.
 There are no dependencies, no network calls and no configuration files.
 The program is a small TypeScript file that runs directly under Node.
 It creates the output directory if that directory is not there yet.
